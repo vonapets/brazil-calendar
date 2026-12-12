@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:13:35Z",
+ "generated_at": "2026-12-12T18:46:02Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026\u20132027",
@@ -23348,8 +23348,8 @@
    "comp": "fic",
    "utc": "2026-12-12T17:00:00Z",
    "ts": 1797094800,
-   "status": "NS",
-   "status_long": "Not started",
+   "status": "2H",
+   "status_long": "Second half",
    "round": "Playoff",
    "home": "Palmeiras",
    "away": "Mamelodi Sundowns",
