@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:46:02Z",
+ "generated_at": "2026-12-13T02:13:12Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026\u20132027",
@@ -23348,20 +23348,20 @@
    "comp": "fic",
    "utc": "2026-12-12T17:00:00Z",
    "ts": 1797094800,
-   "status": "2H",
-   "status_long": "Second half",
+   "status": "PEN",
+   "status_long": "Won on penalties",
    "round": "Playoff",
    "home": "Palmeiras",
    "away": "Mamelodi Sundowns",
    "hid": "2029",
    "aid": "7084",
    "venue": "Jassim Bin Hamad Stadium",
-   "gh": null,
-   "ga": null,
+   "gh": 0,
+   "ga": 0,
    "tbd": false,
    "qual": false,
    "disrupted": false,
-   "finished": false
+   "finished": true
   },
   {
    "id": 401935847,
