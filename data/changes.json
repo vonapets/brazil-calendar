@@ -1,5 +1,16 @@
 [
  {
+  "detected": "2026-12-14",
+  "kind": "moved",
+  "id": 401937547,
+  "comp": "car",
+  "home": "Portuguesa-RJ",
+  "away": "Flamengo",
+  "from_utc": "2027-01-16T20:00:00Z",
+  "to_utc": "2027-01-17T20:00:00Z",
+  "round": "Taca Guanabara"
+ },
+ {
   "detected": "2026-12-09",
   "kind": "status",
   "id": 401936723,
