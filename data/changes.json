@@ -1,5 +1,17 @@
 [
  {
+  "detected": "2026-12-20",
+  "kind": "moved",
+  "id": 401946684,
+  "comp": "bra1",
+  "home": "Flamengo",
+  "away": "Mirassol",
+  "from_utc": "2026-02-25T20:00:00Z",
+  "to_utc": "2027-10-09T18:00:00Z",
+  "round": "",
+  "note": "replaces fixture 401841006 (PST)"
+ },
+ {
   "detected": "2026-12-14",
   "kind": "moved",
   "id": 401937547,
