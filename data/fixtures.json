@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:20:50Z",
+ "generated_at": "2026-12-25T21:28:15Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026\u20132027",
@@ -24704,26 +24704,6 @@
    "finished": false
   },
   {
-   "id": 401937550,
-   "comp": "car",
-   "utc": "2027-01-23T20:00:00Z",
-   "ts": 1800734400,
-   "status": "PST",
-   "status_long": "Postponed",
-   "round": "Taca Guanabara",
-   "home": "Flamengo",
-   "away": "Madureira",
-   "hid": "819",
-   "aid": "4786",
-   "venue": "Estadio do Maracana",
-   "gh": null,
-   "ga": null,
-   "tbd": true,
-   "qual": false,
-   "disrupted": true,
-   "finished": false
-  },
-  {
    "id": 401940511,
    "comp": "gau",
    "utc": "2027-01-23T20:00:00Z",
@@ -24895,7 +24875,7 @@
    "away": "Ferrovi\u00e1ria",
    "hid": "2029",
    "aid": "18126",
-   "venue": null,
+   "venue": "Allianz Parque",
    "gh": null,
    "ga": null,
    "tbd": true,
@@ -24941,6 +24921,26 @@
    "tbd": false,
    "qual": false,
    "disrupted": false,
+   "finished": false
+  },
+  {
+   "id": 401937550,
+   "comp": "car",
+   "utc": "2027-01-25T23:00:00Z",
+   "ts": 1800918000,
+   "status": "PST",
+   "status_long": "Postponed",
+   "round": "Taca Guanabara",
+   "home": "Flamengo",
+   "away": "Madureira",
+   "hid": "819",
+   "aid": "4786",
+   "venue": "Estadio do Maracana",
+   "gh": null,
+   "ga": null,
+   "tbd": false,
+   "qual": false,
+   "disrupted": true,
    "finished": false
   },
   {
@@ -33368,6 +33368,17 @@
    "away": "Bangu",
    "from_utc": "2027-01-30T20:00:00Z",
    "to_utc": "2027-01-31T00:00:00Z",
+   "round": "Taca Guanabara"
+  },
+  {
+   "detected": "2026-12-25",
+   "kind": "moved",
+   "id": 401937550,
+   "comp": "car",
+   "home": "Flamengo",
+   "away": "Madureira",
+   "from_utc": "2027-01-23T20:00:00Z",
+   "to_utc": "2027-01-25T23:00:00Z",
    "round": "Taca Guanabara"
   },
   {

@@ -68,6 +68,17 @@
  {
   "detected": "2026-12-25",
   "kind": "moved",
+  "id": 401937550,
+  "comp": "car",
+  "home": "Flamengo",
+  "away": "Madureira",
+  "from_utc": "2027-01-23T20:00:00Z",
+  "to_utc": "2027-01-25T23:00:00Z",
+  "round": "Taca Guanabara"
+ },
+ {
+  "detected": "2026-12-25",
+  "kind": "moved",
   "id": 401938807,
   "comp": "scb",
   "home": "Flamengo",
