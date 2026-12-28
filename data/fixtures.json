@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:16:28Z",
+ "generated_at": "2026-12-28T12:07:54Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026\u20132027",
@@ -26306,8 +26306,8 @@
   {
    "id": 401936498,
    "comp": "rec",
-   "utc": "2027-02-17T20:00:00Z",
-   "ts": 1802894400,
+   "utc": "2027-02-19T00:30:00Z",
+   "ts": 1802997000,
    "status": "NS",
    "status_long": "Not started",
    "round": "1st Leg",
@@ -26318,7 +26318,7 @@
    "venue": "Alberto Jos\u00e9 Armando (La Bombonera)",
    "gh": null,
    "ga": null,
-   "tbd": true,
+   "tbd": false,
    "qual": false,
    "disrupted": false,
    "finished": false
@@ -26344,26 +26344,6 @@
    "finished": false
   },
   {
-   "id": 401936480,
-   "comp": "rec",
-   "utc": "2027-02-24T20:00:00Z",
-   "ts": 1803499200,
-   "status": "NS",
-   "status_long": "Not started",
-   "round": "",
-   "home": "Palmeiras",
-   "away": "Boca Juniors",
-   "hid": "2029",
-   "aid": "5",
-   "venue": null,
-   "gh": null,
-   "ga": null,
-   "tbd": true,
-   "qual": false,
-   "disrupted": false,
-   "finished": false
-  },
-  {
    "id": 401945595,
    "comp": "lib",
    "utc": "2027-02-24T22:00:00Z",
@@ -26376,6 +26356,26 @@
    "hid": "3458",
    "aid": null,
    "venue": "Arena da Baixada",
+   "gh": null,
+   "ga": null,
+   "tbd": false,
+   "qual": false,
+   "disrupted": false,
+   "finished": false
+  },
+  {
+   "id": 401936480,
+   "comp": "rec",
+   "utc": "2027-02-26T00:30:00Z",
+   "ts": 1803601800,
+   "status": "NS",
+   "status_long": "Not started",
+   "round": "",
+   "home": "Palmeiras",
+   "away": "Boca Juniors",
+   "hid": "2029",
+   "aid": "5",
+   "venue": null,
    "gh": null,
    "ga": null,
    "tbd": false,
@@ -33304,6 +33304,28 @@
   }
  ],
  "changes": [
+  {
+   "detected": "2026-12-28",
+   "kind": "moved",
+   "id": 401936480,
+   "comp": "rec",
+   "home": "Palmeiras",
+   "away": "Boca Juniors",
+   "from_utc": "2027-02-24T20:00:00Z",
+   "to_utc": "2027-02-26T00:30:00Z",
+   "round": ""
+  },
+  {
+   "detected": "2026-12-28",
+   "kind": "moved",
+   "id": 401936498,
+   "comp": "rec",
+   "home": "Boca Juniors",
+   "away": "Palmeiras",
+   "from_utc": "2027-02-17T20:00:00Z",
+   "to_utc": "2027-02-19T00:30:00Z",
+   "round": "1st Leg"
+  },
   {
    "detected": "2026-12-25",
    "kind": "moved",
